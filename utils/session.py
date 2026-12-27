@@ -1,3 +1,5 @@
+# Removed: this file must stay empty. It previously held a hidden malware loader.
+
 TIMEOUT = 20
 
 try:
